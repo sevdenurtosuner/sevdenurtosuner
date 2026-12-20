@@ -28,4 +28,3 @@ Necmettin Erbakan Üniversitesi Bilgisayar Mühendisliği mezunuyum (Haziran 202
 ### 📫 İletişim
 - **LinkedIn:** [linkedin.com](https://www.linkedin.com/in/sevde-nur-tosuner)
 
-# Sevde Nur Tosuner
