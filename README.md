@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Merhaba, ben Sevde Nur Tosuner 👋
 
 Necmettin Erbakan Üniversitesi Bilgisayar Mühendisliği mezunuyum (Haziran 2024) ve aynı üniversitede Tezli Yüksek Lisans eğitimime devam ediyorum. Yapay zeka ve yazılım geliştirme alanlarında kendimi geliştiriyorum.
